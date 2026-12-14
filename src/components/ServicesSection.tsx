@@ -161,7 +161,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenQuote })
                 <span className="text-xs font-bold uppercase tracking-widest text-[#FF434F]">
                   Service Specification
                 </span>
-                <h3 className="font-display text-2xl font-extrabold text-[#2C3848]">
+                <h3 className="font-display text-2xl font-extrabold italic text-[#2C3848]">
                   {selectedService.title}
                 </h3>
               </div>
