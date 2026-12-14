@@ -1,0 +1,6 @@
+{
+  "name": "Naturenesta Solutions",
+  "description": "Industrial Mechanical Construction, Heavy Structure Fabrication, Piping, Pressure Vessels, and Turnkey Engineering Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
