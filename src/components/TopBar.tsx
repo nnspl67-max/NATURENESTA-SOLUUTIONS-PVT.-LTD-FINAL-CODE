@@ -20,7 +20,7 @@ export const TopBar: React.FC<TopBarProps> = ({ isScrolled = false }) => {
     },
     {
       name: 'Facebook',
-      href: social?.facebook || 'https://www.facebook.com',
+      href: (social?.facebook || '').trim(),
       icon: Facebook,
       label: 'Follow us on Facebook',
     },
@@ -51,10 +51,43 @@ export const TopBar: React.FC<TopBarProps> = ({ isScrolled = false }) => {
             <div className="flex items-center gap-1 sm:gap-1.5">
               {socialLinks.map((item) => {
                 const IconComponent = item.icon;
+                const isClickable = Boolean(item.href);
                 const iconColorClass =
                   item.name === 'Facebook'
                     ? 'text-[#55606E] [&_path:first-of-type]:text-[#FF434F]'
                     : '';
+                const baseWrapperClass =
+                  'min-w-[30px] min-h-[30px] sm:min-w-[34px] sm:min-h-[34px] flex items-center justify-center rounded-xl';
+                const iconBadge = (
+                  <span
+                    className={`w-7 h-7 rounded-xl neu-small-extruded flex items-center justify-center text-[#FF434F] ${
+                      isClickable
+                        ? 'group-hover:text-[#FF434F] group-hover:neu-inset group-active:neu-inset group-active:scale-95 transition-all duration-200'
+                        : ''
+                    }`}
+                  >
+                    <IconComponent
+                      className={`w-3.5 h-3.5 ${
+                        isClickable ? 'transition-transform duration-200 group-hover:scale-110 ' : ''
+                      }${iconColorClass}`}
+                    />
+                  </span>
+                );
+
+                if (!isClickable) {
+                  return (
+                    <span
+                      key={item.name}
+                      id={`topbar-social-${item.name.toLowerCase()}`}
+                      role="img"
+                      aria-label={`${item.name} (coming soon)`}
+                      className={`${baseWrapperClass} cursor-default select-none`}
+                    >
+                      {iconBadge}
+                    </span>
+                  );
+                }
+
                 return (
                   <a
                     key={item.name}
@@ -63,11 +96,9 @@ export const TopBar: React.FC<TopBarProps> = ({ isScrolled = false }) => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={item.label}
-                    className="min-w-[30px] min-h-[30px] sm:min-w-[34px] sm:min-h-[34px] flex items-center justify-center group focus:outline-none focus:ring-2 focus:ring-[#FF434F] rounded-xl"
+                    className={`${baseWrapperClass} group focus:outline-none focus:ring-2 focus:ring-[#FF434F]`}
                   >
-                    <span className="w-7 h-7 rounded-xl neu-small-extruded flex items-center justify-center text-[#FF434F] group-hover:text-[#FF434F] group-hover:neu-inset group-active:neu-inset group-active:scale-95 transition-all duration-200">
-                      <IconComponent className={`w-3.5 h-3.5 transition-transform duration-200 group-hover:scale-110 ${iconColorClass}`} />
-                    </span>
+                    {iconBadge}
                   </a>
                 );
               })}

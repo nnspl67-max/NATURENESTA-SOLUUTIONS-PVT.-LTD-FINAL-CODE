@@ -263,6 +263,10 @@ export const SITE_IMAGES = {
   ],
 };
 
+// Official Facebook Page URL — leave empty ('') until the official page is created.
+// Once set (e.g. 'https://www.facebook.com/your-official-page'), the Facebook icon becomes clickable automatically.
+export const FACEBOOK_URL = '';
+
 export const SITE_CONTENT = {
   company: {
     name: 'NATURENESTA SOLUUTIONS PRIVATE LIMITED',
@@ -299,7 +303,7 @@ export const SITE_CONTENT = {
     social: {
       linkedin: 'https://www.linkedin.com',
       instagram: 'https://www.instagram.com/naturenesta_soluutions01?knvt=OXplZ3RweHVxcTJw',
-      facebook: 'https://www.facebook.com',
+      facebook: FACEBOOK_URL,
       youtube: 'https://www.youtube.com',
     },
   },
