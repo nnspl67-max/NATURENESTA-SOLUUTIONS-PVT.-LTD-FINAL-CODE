@@ -14,7 +14,7 @@ export const TopBar: React.FC<TopBarProps> = ({ isScrolled = false }) => {
   const socialLinks = [
     {
       name: 'Instagram',
-      href: social?.instagram || 'https://www.instagram.com',
+      href: social?.instagram || 'https://www.instagram.com/naturenesta_soluutions01?knvt=OXplZ3RweHVxcTJw',
       icon: Instagram,
       label: 'Follow us on Instagram',
     },

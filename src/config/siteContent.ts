@@ -298,7 +298,7 @@ export const SITE_CONTENT = {
     panIndia: 'Pan India Industrial Execution',
     social: {
       linkedin: 'https://www.linkedin.com',
-      instagram: 'https://www.instagram.com',
+      instagram: 'https://www.instagram.com/naturenesta_soluutions01?knvt=OXplZ3RweHVxcTJw',
       facebook: 'https://www.facebook.com',
       youtube: 'https://www.youtube.com',
     },
