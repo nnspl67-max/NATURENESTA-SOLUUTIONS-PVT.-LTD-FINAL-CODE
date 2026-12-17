@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import slideEngineeringImg from '../assets/optimized/hero_engineering.webp';
 import slideStructuralImg from '../assets/optimized/hero_structural.webp';
 import slidePipingImg from '../assets/optimized/hero_piping.webp';
 import slideVesselsImg from '../assets/optimized/hero_vessels.webp';
@@ -35,7 +34,7 @@ const SLIDE_TRANSLATE_CLASSES = [
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'precision-engineering',
-    image: slideEngineeringImg,
+    image: '/assets/aistudio/construction_site_1920x800_realistic_e9820ee1.jpg',
     alt: 'Naturenesta Soluutions industrial structural steel erection with mobile cranes at plant site',
     title: 'Building the Future with Precision Engineering',
     highlightWord: 'Precision',
@@ -221,8 +220,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote, onOpenBrochure }) => {
                       fetchPriority={index === 0 ? 'high' : 'low'}
                       onError={() => handleImageError(slide.id)}
                       className={`w-full ${
-                        index === 0 ? 'h-[800px]' : index === 1 ? 'h-[750px]' : 'h-full'
-                      } object-cover object-center`}
+                        index === 1 ? 'h-[750px]' : 'h-full'
+                      } object-cover ${
+                        index === 0 ? 'object-[70%_center] sm:object-center' : 'object-center'
+                      }`}
                       referrerPolicy="no-referrer"
                     />
                   )}
