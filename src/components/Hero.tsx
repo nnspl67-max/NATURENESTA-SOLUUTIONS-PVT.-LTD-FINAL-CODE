@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import slideStructuralImg from '../assets/optimized/hero_structural.webp';
-import slidePipingImg from '../assets/optimized/hero_piping.webp';
+import slidePipingImg from '../assets/images/regenerated_image_1797501527646.jpg';
 import slideVesselsImg from '../assets/optimized/hero_vessels.webp';
 import slideTurnkeyImg from '../assets/optimized/hero_turnkey.webp';
 import { preloadImage, shouldBackgroundPreload } from '../utils/imagePreloader';
@@ -45,7 +44,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'structural-steel',
-    image: slideStructuralImg,
+    image: '/assets/aistudio/steel_structure_1920x800_natural_c1653246.jpg',
     alt: 'Heavy structural steel multi-bay frame fabrication and high-altitude crane erection',
     title: 'Heavy Structural Steel Fabrication & Erection',
     highlightWord: 'Structural Steel',
@@ -219,10 +218,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote, onOpenBrochure }) => {
                       decoding={index === 0 ? 'sync' : 'async'}
                       fetchPriority={index === 0 ? 'high' : 'low'}
                       onError={() => handleImageError(slide.id)}
-                      className={`w-full ${
-                        index === 1 ? 'h-[750px]' : 'h-full'
-                      } object-cover ${
-                        index === 0 ? 'object-[70%_center] sm:object-center' : 'object-center'
+                      className={`w-full h-full object-cover ${
+                        index === 0
+                          ? 'object-[70%_center] sm:object-center'
+                          : index === 1
+                            ? 'object-[65%_center] sm:object-center'
+                            : index === 2
+                              ? 'object-[55%_center] sm:object-center'
+                              : 'object-center'
                       }`}
                       referrerPolicy="no-referrer"
                     />
