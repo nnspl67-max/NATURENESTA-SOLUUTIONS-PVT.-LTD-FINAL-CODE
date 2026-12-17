@@ -62,7 +62,7 @@ export const Logo: React.FC<LogoProps> = ({
         {useReferenceTextStyle ? (
           <span
             className={`uppercase ${
-              isNavbar ? 'text-[20px]' : 'text-base sm:text-lg'
+              isNavbar ? 'text-[20px]' : size === 'lg' ? 'text-xl sm:text-[22px]' : 'text-base sm:text-lg'
             } font-bold tracking-[0.015em] leading-[0.95] flex items-center gap-0 whitespace-nowrap`}
           >
             <span className="logo-reference-title">NATURE</span>
@@ -78,7 +78,7 @@ export const Logo: React.FC<LogoProps> = ({
           useReferenceTextStyle ? (
             <span
               className={`logo-reference-subtitle mt-0.5 pr-0 pb-0 mr-0 mb-0 font-bold ${
-                isNavbar ? 'text-[13px]' : 'text-xs'
+                isNavbar ? 'text-[13px]' : size === 'lg' ? 'text-sm' : 'text-xs'
               } leading-none tracking-[0.01em] sm:tracking-[0.04em] truncate`}
             >
               Soluutions Private Limited

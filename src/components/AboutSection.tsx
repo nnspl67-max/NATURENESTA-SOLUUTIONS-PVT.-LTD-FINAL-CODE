@@ -6,24 +6,24 @@ import { MapPin, CheckCircle2, Factory, HardHat, Compass } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-24 md:py-32 bg-[#E0E5EC] relative">
+    <section id="about" className="py-8 md:py-10 bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full neu-pill-extruded text-xs font-bold uppercase tracking-widest text-[#FF434F] mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full neu-pill-extruded text-xs font-bold uppercase tracking-widest text-[#FF434F] mb-3">
             <Compass className="w-3.5 h-3.5" />
             <span>ABOUT US</span>
           </div>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#2C3848] tracking-tight">
             Engineering Beyond Expectations
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-[#6B7280]">
+          <p className="mt-3 text-base sm:text-lg text-[#6B7280]">
             Trusted industrial mechanical construction and turnkey engineering partner across India.
           </p>
         </div>
 
         {/* 2-Column Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Authentic Story & Key Highlights */}
           <div className="lg:col-span-7 space-y-6">
             <div className="neu-extruded p-6 sm:p-8 rounded-[32px]">

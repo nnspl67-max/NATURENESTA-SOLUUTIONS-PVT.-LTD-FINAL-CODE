@@ -66,24 +66,24 @@ export const IndustriesSection: React.FC<IndustriesSectionProps> = ({ onOpenQuot
   };
 
   return (
-    <section id="industries" className="py-24 md:py-32 bg-[#E0E5EC] relative">
+    <section id="industries" className="py-8 md:py-10 bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full neu-pill-extruded text-xs font-bold uppercase tracking-widest text-[#FF434F] mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full neu-pill-extruded text-xs font-bold uppercase tracking-widest text-[#FF434F] mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             <span>SECTOR EXPERTISE</span>
           </div>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#2C3848] tracking-tight">
             Industries We Serve
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-[#6B7280]">
+          <p className="mt-3 text-base sm:text-lg text-[#6B7280]">
             Providing specialized mechanical engineering, fabrication, and erection across key national industrial sectors.
           </p>
         </div>
 
         {/* 10 Industries Tactile Neumorphic Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
           {INDUSTRIES_DATA.map((ind) => {
             const isSelected = selectedIndustry?.id === ind.id;
             return (

@@ -85,10 +85,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenQuote }) =
   )}`;
 
   return (
-    <section id="contact" className="py-24 md:py-32 bg-[#E0E5EC] relative">
+    <section id="contact" className="py-8 md:py-10 bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Pre-Contact High Impact Industrial Banner */}
-        <div className="neu-extruded rounded-[32px] p-8 sm:p-12 mb-16 text-center relative overflow-hidden bg-gradient-to-b from-[#E0E5EC] to-[#D9DFE8]">
+        <div className="neu-extruded rounded-[32px] p-6 sm:p-10 mb-8 md:mb-10 text-center relative overflow-hidden bg-gradient-to-b from-[#E0E5EC] to-[#D9DFE8]">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full neu-pill-extruded text-xs font-bold uppercase tracking-widest text-[#FF434F] mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             <span>START YOUR PROJECT</span>
@@ -127,7 +127,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenQuote }) =
         </div>
 
         {/* 2-Column Contact Info + Form */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Left Column: Official Contact Data */}
           <div className="lg:col-span-5 space-y-6">
             <div className="neu-extruded rounded-[32px] p-7">

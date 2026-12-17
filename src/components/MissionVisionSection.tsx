@@ -4,9 +4,9 @@ import { Target, Compass, Sparkles, Shield, Lightbulb } from 'lucide-react';
 
 export const MissionVisionSection: React.FC = () => {
   return (
-    <section id="mission-vision" className="py-24 md:py-32 bg-[#E0E5EC] relative">
+    <section id="mission-vision" className="py-8 md:py-10 bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           {/* Mission Card */}
           <div className="neu-extruded rounded-[32px] p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden group hover:translate-y-[-3px] transition-all duration-300">
             <div>
