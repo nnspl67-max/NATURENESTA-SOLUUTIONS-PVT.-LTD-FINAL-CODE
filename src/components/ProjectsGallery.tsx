@@ -29,7 +29,7 @@ export const ProjectsGallery: React.FC<ProjectsGalleryProps> = ({ onOpenQuote })
       : PROJECTS_DATA.filter((p) => p.category === selectedCategory);
 
   return (
-    <section id="projects" className="py-8 md:py-10 bg-[#E0E5EC] relative">
+    <section id="projects" className="py-[62px] md:py-[70px] bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 md:mb-8">

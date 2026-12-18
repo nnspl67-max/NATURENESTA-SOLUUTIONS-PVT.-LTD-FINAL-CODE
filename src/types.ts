@@ -38,24 +38,10 @@ export interface WhyChooseItem {
   title: string;
   description: string;
   iconName: string;
-  imageUrl?: string;
-  imageAlt?: string;
 }
 
 export interface SafetyQualityItem {
   title: string;
   description: string;
   iconName: string;
-}
-
-export interface QuoteRequestForm {
-  name: string;
-  company: string;
-  email: string;
-  phone: string;
-  serviceCategory: string;
-  industry: string;
-  projectLocation: string;
-  timeline: string;
-  message: string;
 }

@@ -28,7 +28,7 @@ import cementPlantsImg from '../assets/optimized/industry_cement.webp';
 import pipingProjectImg from '../assets/optimized/project_piping.webp';
 import structuralProjectImg from '../assets/optimized/project_structural.webp';
 import machineryProjectImg from '../assets/optimized/project_machinery.webp';
-import shutdownProjectImg from '../assets/images/regenerated_image_1797233221927.jpg';
+import shutdownOverhaulImg from '../assets/images/regenerated_image_1797574383390.jpg';
 import breweriesImg from '../assets/optimized/industry_breweries.webp';
 import chemicalIndustryImg from '../assets/optimized/industry_chemical.webp';
 import powerPlantsImg from '../assets/optimized/industry_power_boiler.webp';
@@ -37,60 +37,28 @@ import heavyStructureImg from '../assets/optimized/service_heavy_structure.webp'
 import industrialPipingImg from '../assets/optimized/service_piping.webp';
 import pressureVesselsImg from '../assets/optimized/service_vessels_new.webp';
 import pebSolutionsImg from '../assets/optimized/service_peb.webp';
-import shutdownMaintenanceImg from '../assets/optimized/service_shutdown.webp';
 import fallbackEngineeringImg from '../assets/optimized/fallback_engineering.webp';
 import aboutSiteImg from '../assets/optimized/about_site.webp';
-import safetyQualityImg from '../assets/optimized/safety_quality.webp';
 import bottlingImg from '../assets/optimized/industry_bottling_new.webp';
 import foodProcessingImg from '../assets/optimized/industry_food_new.webp';
 import manufacturingImg from '../assets/optimized/industry_manufacturing_new.webp';
-import whyTeamImg from '../assets/optimized/why_team.webp';
-import whySafetyImg from '../assets/optimized/why_safety.webp';
-import whyTimelyImg from '../assets/optimized/why_timely.webp';
-
-export interface ImageConfigItem {
-  url: string;
-  alt: string;
-}
 
 export const SITE_IMAGES = {
-  // Global Fallback Image (used if any provided image link is broken or unavailable)
   fallback: {
     url: fallbackEngineeringImg,
     alt: 'Naturenesta Soluutions Industrial Mechanical Engineering',
   },
 
-  // 1. Branding & Logo (Optional custom image logo; if null/empty, the authentic SVG emblem is rendered)
-  logo: {
-    url: '', // Optional: e.g. '/logo.png' or external URL
-    alt: 'Naturenesta Soluutions Private Limited Logo',
-  },
-
-  // 2. Hero Section Main Industrial Visual Showcase
-  hero: {
-    url: fallbackEngineeringImg,
-    alt: 'Heavy Industrial Structural Steel Fabrication and Turnkey Plant Erection',
-  },
-
-  // 3. About Us Section Showcase Visual
   about: {
     url: aboutSiteImg,
     alt: 'Heavy Structural Steel Erection and Process Plant Towers at Site',
   },
 
-  // 4. Sister Concern Spotlight (Brenco Engineering Equipments)
   sisterConcern: {
     url: sisterConcernImg,
     alt: 'Brenco Engineering Equipments Shell-and-Tube Heat Exchanger Fabrication',
   },
 
-  // 5. Safety & Quality Standards Section
-  safetyQuality: {
-    url: safetyQualityImg,
-    alt: 'Precision Equipment Quality Inspection and Zero-Accident HSE Protocols',
-  },
-
-  // 6. Core Services Images
   services: {
     mechanicalConstruction: {
       url: mechanicalConstructionImg,
@@ -113,12 +81,11 @@ export const SITE_IMAGES = {
       alt: 'Pre-Engineered Building (PEB) Warehouse & Insulated Wall Cladding',
     },
     shutdownMaintenance: {
-      url: shutdownMaintenanceImg,
-      alt: 'Plant Shutdown Overhaul, Stack Rigging and Annual Maintenance Services',
+      url: shutdownOverhaulImg,
+      alt: 'Industrial Process Plant Shutdown Overhaul, Heat Exchanger Maintenance and Pipeline Servicing',
     },
   },
 
-  // 7. Industries We Serve Images
   industries: {
     steelPlants: {
       url: steelPlantsImg,
@@ -162,31 +129,6 @@ export const SITE_IMAGES = {
     },
   },
 
-  // 8. Why Choose Us Value Pillars Visual Assets
-  whyChooseUs: {
-    experiencedTeam: {
-      url: whyTeamImg,
-      alt: 'Highly Qualified Engineers Inspecting Heavy Welded Steel Girders',
-    },
-    qualityAssurance: {
-      url: safetyQualityImg,
-      alt: 'Rigorous Quality Checks and International Inspection Standards',
-    },
-    safetyFirst: {
-      url: whySafetyImg,
-      alt: 'Zero-Accident Safety Compliance and HSE Culture at Site',
-    },
-    timelyDelivery: {
-      url: whyTimelyImg,
-      alt: 'Efficient Turnaround and Timely Industrial PEB Execution',
-    },
-    panIndiaServices: {
-      url: fallbackEngineeringImg,
-      alt: 'Nationwide Industrial Execution Across Multiple States',
-    },
-  },
-
-  // 9. Interactive Projects Gallery Portfolio
   projects: [
     {
       id: 'proj-1',
@@ -256,7 +198,7 @@ export const SITE_IMAGES = {
       scope: 'Emergency & Scheduled Shutdown Equipment Replacement',
       description:
         'Round-the-clock shutdown overhaul including pipeline section replacement, heat exchanger retubing, valve servicing, and structural refurbishment with zero schedule overrun.',
-      image: shutdownProjectImg,
+      image: shutdownOverhaulImg,
       alt: 'Major Industrial Process Plant Shutdown Overhaul and Heat Exchanger Piping Maintenance',
       highlights: ['Strict Time-Window Completion', '24/7 Site Mobilization', 'Quality NDT Validation'],
     },
@@ -264,8 +206,7 @@ export const SITE_IMAGES = {
 };
 
 // Official Facebook Page URL — leave empty ('') until the official page is created.
-// Once set (e.g. 'https://www.facebook.com/your-official-page'), the Facebook icon becomes clickable automatically.
-export const FACEBOOK_URL = '';
+const FACEBOOK_URL = '';
 
 export const SITE_CONTENT = {
   company: {
@@ -307,7 +248,4 @@ export const SITE_CONTENT = {
       youtube: 'https://www.youtube.com',
     },
   },
-  images: SITE_IMAGES,
 };
-
-export default SITE_CONTENT;

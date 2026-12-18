@@ -6,7 +6,7 @@ import { Factory, Users2, CheckCircle } from 'lucide-react';
 
 export const SisterConcernSection: React.FC = () => {
   return (
-    <section id="sister-concern" className="py-8 md:py-10 bg-[#E0E5EC] relative">
+    <section id="sister-concern" className="py-[62px] md:py-[70px] bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="neu-extruded rounded-[32px] p-6 sm:p-10 relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

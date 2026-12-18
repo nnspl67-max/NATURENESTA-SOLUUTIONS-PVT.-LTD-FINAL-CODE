@@ -3,18 +3,10 @@
 @layer base {
   :root {
     --bg: #E0E5EC;
-    --bg-surface: #E0E5EC;
     --ink: #3D4852;
-    --text-primary: #3D4852;
-    --muted: #6B7280;
-    --text-muted: #6B7280;
     --accent: #FF434F;
-    --accent-hover: #FF5560;
-    --accent-dark: #E02B37;
     --shadow-light: rgba(255, 255, 255, 0.5);
     --shadow-dark: rgba(163, 177, 198, 0.6);
-    --neu-shadow-dark: rgba(163, 177, 198, 0.6);
-    --neu-shadow-light: rgba(255, 255, 255, 0.5);
   }
 
   body {
@@ -23,45 +15,45 @@
     font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
   }
 
-  h1, h2, h3, h4, h5, h6, .font-display, .title-font {
+  h1, h2, h3, h4, h5, h6, .font-display {
     font-family: 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
     font-weight: 800;
   }
 }
 
 /* Editorial Aesthetic Neumorphic Physics */
-.extruded, .neu-extruded {
+.neu-extruded {
   background: var(--bg);
   box-shadow: 9px 9px 16px var(--shadow-dark), -9px -9px 16px var(--shadow-light);
   transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.neu-extruded-hover:hover, .extruded:hover {
+.neu-extruded-hover:hover {
   box-shadow: 12px 12px 20px rgba(163, 177, 198, 0.7), -12px -12px 20px rgba(255, 255, 255, 0.6);
 }
 
-.extruded-small, .neu-small-extruded {
+.neu-small-extruded {
   background: var(--bg);
   box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
   transition: box-shadow 0.25s ease-out, transform 0.25s ease-out;
 }
 
-.extruded-small:hover, .neu-small-extruded:hover {
+.neu-small-extruded:hover {
   box-shadow: 7px 7px 14px rgba(163, 177, 198, 0.65), -7px -7px 14px rgba(255, 255, 255, 0.6);
 }
 
-.pill, .neu-pill-extruded {
+.neu-pill-extruded {
   border-radius: 9999px;
   background: var(--bg);
   box-shadow: 4px 4px 8px rgba(163, 177, 198, 0.55), -4px -4px 8px rgba(255, 255, 255, 0.6);
 }
 
-.inset, .neu-inset {
+.neu-inset {
   background: var(--bg);
   box-shadow: inset 6px 6px 10px var(--shadow-dark), inset -6px -6px 10px var(--shadow-light);
 }
 
-.inset-small, .neu-small-inset {
+.neu-small-inset {
   background: var(--bg);
   box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
 }
@@ -71,18 +63,8 @@
   box-shadow: inset 10px 10px 20px rgba(163, 177, 198, 0.7), inset -10px -10px 20px rgba(255, 255, 255, 0.6);
 }
 
-.card-lg {
-  border-radius: 32px;
-  background: var(--bg);
-}
-
-.title-font {
-  font-family: 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
-  font-weight: 800;
-}
-
 /* Primary Accent Button & Active States */
-.accent-btn, .neu-btn-primary {
+.neu-btn-primary {
   background-color: var(--accent);
   background: linear-gradient(135deg, #FF5560 0%, #FF434F 100%);
   box-shadow: 6px 6px 14px rgba(255, 67, 79, 0.38), -4px -4px 10px rgba(255, 255, 255, 0.65), inset 1px 1px 2px rgba(255, 255, 255, 0.35);
@@ -92,13 +74,13 @@
   transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease;
 }
 
-.accent-btn:hover, .neu-btn-primary:hover {
+.neu-btn-primary:hover {
   background: linear-gradient(135deg, #FF6670 0%, #FF434F 100%);
   box-shadow: 8px 8px 18px rgba(255, 67, 79, 0.45), -6px -6px 14px rgba(255, 255, 255, 0.8), inset 1px 1px 2px rgba(255, 255, 255, 0.4);
   transform: translateY(-1px);
 }
 
-.accent-btn:active, .neu-btn-primary:active {
+.neu-btn-primary:active {
   background: linear-gradient(135deg, #E63844 0%, #D82F3B 100%);
   box-shadow: inset 4px 4px 8px rgba(140, 15, 25, 0.6), inset -3px -3px 6px rgba(255, 120, 130, 0.4);
   transform: translateY(1px);
@@ -155,16 +137,6 @@
   box-shadow: inset 6px 6px 12px rgba(163, 177, 198, 0.7), inset -6px -6px 12px rgba(255, 255, 255, 0.6), 0 0 0 2px #FF434F;
 }
 
-/* Subtle pulse animation for indicators */
-@keyframes subtle-float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-6px); }
-}
-
-.animate-subtle-float {
-  animation: subtle-float 4s ease-in-out infinite;
-}
-
 /* Reference Brand Wordmark Typography & Metallic Colors */
 .logo-reference-font {
   font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
@@ -196,10 +168,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-subtle-float {
-    animation: none;
-  }
-
   .hero-bar-progress {
     animation: none;
     transform: scaleX(1);

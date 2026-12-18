@@ -85,7 +85,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenQuote }) =
   )}`;
 
   return (
-    <section id="contact" className="py-8 md:py-10 bg-[#E0E5EC] relative">
+    <section id="contact" className="py-[62px] md:py-[70px] bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Pre-Contact High Impact Industrial Banner */}
         <div className="neu-extruded rounded-[32px] p-6 sm:p-10 mb-8 md:mb-10 text-center relative overflow-hidden bg-gradient-to-b from-[#E0E5EC] to-[#D9DFE8]">

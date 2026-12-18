@@ -20,7 +20,7 @@ export const Footer: React.FC<FooterProps> = ({
   };
 
   return (
-    <footer id="main-footer" className="bg-[#E0E5EC] pt-14 pb-10 border-t border-[#C4CBD6]/70 relative">
+    <footer id="main-footer" className="bg-[#E0E5EC] pt-[84px] pb-10 border-t border-[#C4CBD6]/70 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 items-start pb-12">
           {/* Column 1: Brand & Summary */}

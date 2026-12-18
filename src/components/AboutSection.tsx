@@ -6,7 +6,7 @@ import { MapPin, CheckCircle2, Factory, HardHat, Compass } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-8 md:py-10 bg-[#E0E5EC] relative">
+    <section id="about" className="py-[62px] md:py-[70px] bg-[#E0E5EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">

@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import slidePipingImg from '../assets/images/regenerated_image_1797501527646.jpg';
-import slideVesselsImg from '../assets/optimized/hero_vessels.webp';
-import slideTurnkeyImg from '../assets/optimized/hero_turnkey.webp';
+import slideStructuralImg from '../assets/images/regenerated_image_1797573415815.png';
+import slidePipingImg from '../assets/images/regenerated_image_1797573235938.png';
+import slideVesselsImg from '../assets/images/regenerated_image_1797573807913.png';
+import slideTurnkeyImg from '../assets/images/regenerated_image_1797574056843.png';
 import { preloadImage, shouldBackgroundPreload } from '../utils/imagePreloader';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -44,7 +45,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'structural-steel',
-    image: '/assets/aistudio/steel_structure_1920x800_natural_c1653246.jpg',
+    image: slideStructuralImg,
     alt: 'Heavy structural steel multi-bay frame fabrication and high-altitude crane erection',
     title: 'Heavy Structural Steel Fabrication & Erection',
     highlightWord: 'Structural Steel',
@@ -225,7 +226,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote, onOpenBrochure }) => {
                             ? 'object-[65%_center] sm:object-center'
                             : index === 2
                               ? 'object-[55%_center] sm:object-center'
-                              : 'object-center'
+                              : index === 3
+                                ? 'object-[58%_center] sm:object-center'
+                                : 'object-[58%_center] sm:object-center'
                       }`}
                       referrerPolicy="no-referrer"
                     />
